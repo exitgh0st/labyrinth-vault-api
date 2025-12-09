@@ -1,0 +1,18 @@
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+
+    <include file="migration-scripts/001-create-user-table.xml"/>
+    <include file="migration-scripts/002-create-role-table.xml" />
+    <include file="migration-scripts/003-create-session-table.xml" />
+    <include file="migration-scripts/004-seed-role-data.xml" />
+    <include file="migration-scripts/005-seed-user-data.xml" />
+    <include file="migration-scripts/006-create-user-role-table.xml" />
+    <include file="migration-scripts/007-seed-user-role-data.xml" />
+    <include file="migration-scripts/008-add-password-reset-fields.xml" />
+
+
+</databaseChangeLog>
