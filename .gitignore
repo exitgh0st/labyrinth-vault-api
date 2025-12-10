@@ -63,3 +63,5 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 #Log files
 logs/
 *.log
+CRITICAL_FIXES_APPLIED.md
+CODEBASE_REVIEW.md
